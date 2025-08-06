@@ -1,11 +1,11 @@
 import React from 'react'
-import classes from './iceCream.module.css'
+import classes from './IceCream.module.css'
 import Scoop from '../Scoop/Scoop'
-const iceCream = () => {
+const IceCream = () => {
   return (
     <div>
           <div>
-            <div className={classes.icecream} >
+            <div className={classes.IceCream} >
               <p className={classes.cone}></p>
               {/* <!-- <p>Please start adding scoops</p> --> */}
                    <Scoop/>
@@ -16,4 +16,4 @@ const iceCream = () => {
   )
 }
 
-export default iceCream
+export default IceCream
